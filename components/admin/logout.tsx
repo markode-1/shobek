@@ -1,0 +1,1 @@
+'use client';import {useRouter} from 'next/navigation';import {createClient} from '@/lib/supabase/client';export function AdminLogout(){const router=useRouter();return <button onClick={async()=>{await createClient().auth.signOut();router.push('/account');router.refresh()}} className="text-xs text-rose-600">تسجيل الخروج</button>}
